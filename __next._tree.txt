@@ -1,0 +1,3 @@
+:HL["/felipe-guimaraes-taubate/_next/static/css/65c773b0c02527a9.css","style"]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"cd5LS795OLfvc1Dspddax","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
