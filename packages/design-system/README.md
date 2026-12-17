@@ -1,0 +1,1 @@
+Display / Body · Outfit, Work Sans · tokens em config-tailwind. Botões e cabeçalho em apps/web/src/app.

@@ -1,0 +1,27 @@
+{
+  "brand": "Felipe Guimarães",
+  "sub": "Oficina mecânica",
+  "title": "Mecânica com|nome e sobrenome.",
+  "desc": "Fale com a oficina no Jardim Ana Rosa e combine a avaliação do seu carro.",
+  "cta": "Consultar a agenda",
+  "section": "Vamos falar do seu carro?",
+  "items": [
+    [
+      "Manutenção",
+      "Informe o modelo e a última manutenção feita para consultar os próximos cuidados."
+    ],
+    [
+      "Avaliação",
+      "Conte o que está acontecendo com o veículo e em que momento você percebe o problema."
+    ],
+    [
+      "Orçamento",
+      "Converse sobre disponibilidade, etapas da avaliação e condições antes da visita."
+    ]
+  ],
+  "address": "Av. da Fraternidade, 944 - Jardim Ana Rosa, Taubaté - SP, 12071-113",
+  "number": "5512991911076",
+  "name": "Oficina Mecânica Felipe Guimarães",
+  "slug": "felipe-guimaraes-taubate",
+  "mode": "B"
+}

@@ -1,0 +1,1 @@
+Emil · entrada única e curta para guiar a leitura. Montagem linear em tela cheia de três planos de oficina com texto alinhado à esquerda. Controle de seleção imediato, transições de 220 ms, foco visível, sem captura de rolagem. Sem som.

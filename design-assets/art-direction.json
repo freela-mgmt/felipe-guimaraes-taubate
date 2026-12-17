@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "taubate-ref-8238c257ff76",
+  "name": "Throttle Haus",
+  "referenceCatalogId": "ref-8238c257ff76",
+  "references": [
+    {
+      "type": "website",
+      "original_url": "https://throttlehaus.ca/"
+    }
+  ],
+  "mode": "B",
+  "cinematic": true,
+  "blueprint": {
+    "stage": "Montagem linear em tela cheia de três planos de oficina com texto alinhado à esquerda.",
+    "source": "Vídeo principal da marca automotiva",
+    "measurement": "reference/{1366,390}dom.json + states quando acessíveis. Dimensões em CSS px. Capturas parciais por banners, loaders ou contexto WebGL. Velocidades originais desconhecidas.",
+    "adaptation": "Abertura, três motivos de contato, rotas. Sem loja, preços, jogo ou 3D. Fotografias ilustrativas em cover.",
+    "slots": [
+      3807517,
+      13065690,
+      3807329
+    ],
+    "progress": "entrada 1.1s, seleção manual por botão",
+    "catalog": "A",
+    "applied": "B"
+  }
+}
